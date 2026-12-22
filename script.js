@@ -1,8 +1,8 @@
 // EDIT THESE BEFORE PUBLISHING:
 // Use international format without + for WhatsApp, e.g. 97798XXXXXXXX
-const WHATSAPP_NUMBER = '9779800000000';
+const WHATSAPP_NUMBER = '+9779843689174';
 // Use international format with + for telephone, e.g. +97798XXXXXXXX
-const PHONE_NUMBER = '+9779800000000';
+const PHONE_NUMBER = '+9779843689174';
 
 const langButton = document.getElementById('langSwitch');
 let currentLanguage = 'en';
